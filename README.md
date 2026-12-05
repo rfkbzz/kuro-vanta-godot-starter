@@ -1,4 +1,4 @@
-# KURO VANTA Drift Phonk Starter (Godot 4)
+# KURO VANTA Drift Phonk Starter: looping music player for Godot 4
 
 Drop-in music player for Godot 4: **gapless OGG loops, fade in / fade out, equal-power crossfade between tracks, optional bar-synced switching**. Ships with one free drift phonk track so it works the moment you press F5.
 
@@ -7,9 +7,10 @@ Drop-in music player for Godot 4: **gapless OGG loops, fade in / fade out, equal
 ## What's inside
 
 ```
-godot-starter/
+kuro-vanta-godot-starter/
   project.godot                  open this folder in Godot to try the demo
   README.md
+  test/test_starter.gd           headless test of MusicLoop
   kuro_vanta_starter/            <- copy this folder into your own project
     music_loop.gd                the MusicLoop node (class_name MusicLoop)
     demo.tscn / demo.gd          demo scene (buttons + keys 1, 2, S, P)
@@ -20,7 +21,7 @@ godot-starter/
 
 ## Installation
 
-**Try it:** Godot 4 > Import > select `godot-starter/project.godot` > Run (F5).
+**Try it:** Godot 4 > Import > select `project.godot` > Run (F5).
 
 **Use it in your game:** copy the `kuro_vanta_starter/` folder to the root of your project (`res://kuro_vanta_starter/`). Keep that path, or re-open `demo.tscn` and let Godot fix the paths.
 
@@ -53,15 +54,15 @@ $MusicLoop.track_started.connect(func(t): print("now playing ", t))
 
 ### Why it sounds clean
 
-- **Gapless loop:** OGG Vorbis loops without a gap in Godot (MP3 encoders can add padding, i.e. a tiny silence at the loop point). The KURO VANTA files are mastered with a 4 s end-to-start crossfade baked in, so the loop point is inaudible.
+- **Gapless loop:** OGG Vorbis loops without a gap in Godot (MP3 encoders can add padding, i.e. a tiny silence at the loop point). The bundled 116 s track is edited so its end flows into its start; no gap or click was heard at the loop point.
 - **Equal-power crossfade** (sin/cos curves) instead of a linear volume ramp: no loudness dip halfway through the switch.
-- **Interrupt-safe:** spam `play_track()` and fades restart from the current volume, never from zero. Going back to a track that is still fading out (A -> B -> A) reverses its fade instead of restarting it.
+- **Interrupt-safe:** spam `play_track()` and fades restart from the current volume, never from zero (limit: two decks, so a third track started mid-crossfade cuts the oldest outgoing one at once). Going back to a track that is still fading out (A -> B -> A) reverses its fade instead of restarting it.
 - **Bar-synced switching** (optional): set `bpm` and `sync_to_bar` and the new track enters on the next bar line of the current one, like a DJ transition. Works best when track length is a whole number of bars.
 
 ## Licence
 
 - **Code** (`music_loop.gd`, `demo.gd`, `demo.tscn`, `project.godot`): MIT, see `kuro_vanta_starter/LICENSE-CODE.txt`.
-- **Music** (`audio/03-midnight-touge.ogg`): free for commercial and free games, videos and streams. Credit "Music: KURO VANTA" appreciated. Not allowed: reselling or redistributing the audio as a sound pack or as your own music, Content ID registration. See `kuro_vanta_starter/audio/LICENSE-AUDIO.txt`.
+- **Music** (`audio/03-midnight-touge.ogg`): **CC BY 4.0**, free for commercial and free games, videos and streams, also in open-source repos. Credit "Music: KURO VANTA" and indicate changes. No Content ID registration. See `kuro_vanta_starter/audio/LICENSE-AUDIO.txt`.
 - **AI disclosure:** Music generated with AI (ACE-Step 1.5), disclosed.
 
 ## Known limits
