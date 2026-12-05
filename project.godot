@@ -1,0 +1,15 @@
+; Engine configuration file.
+; Open this folder in Godot 4 and press F5 to run the demo.
+
+config_version=5
+
+[application]
+
+config/name="KURO VANTA Drift Phonk Starter"
+run/main_scene="res://kuro_vanta_starter/demo.tscn"
+config/features=PackedStringArray("4.2", "GL Compatibility")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
