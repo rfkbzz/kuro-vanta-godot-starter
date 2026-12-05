@@ -1,5 +1,8 @@
 KURO VANTA - Midnight Touge (03-midnight-touge.ogg)
-Free to use in commercial and free games, videos and streams. Credit "Music: KURO VANTA" appreciated.
-Not allowed: reselling/redistributing the audio file as a sound pack or as your own music; Content ID registration.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0), see creativecommons.org/licenses/by/4.0
+Copyright (c) 2026 KURO VANTA
+You may use it in commercial and free games, videos and streams, and redistribute it (also inside open-source game repos),
+as long as you credit "Music: KURO VANTA" and indicate changes.
+Content ID registration of this track is not permitted.
 AI disclosure: Music generated with AI (ACE-Step 1.5), disclosed. Selected and edited by us.
 KURO VANTA is a virtual artist; no real artist is imitated.
