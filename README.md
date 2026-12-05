@@ -10,8 +10,8 @@ Drop-in music player for Godot 4: **gapless OGG loops, fade in / fade out, equal
 kuro-vanta-godot-starter/
   project.godot                  open this folder in Godot to try the demo
   README.md
-  test/test_starter.gd           headless test of MusicLoop
-  kuro_vanta_starter/            <- copy this folder into your own project
+  (test/ lives inside the addon folder)
+  addons/kuro_vanta_music/            <- copy this folder into your own project
     music_loop.gd                the MusicLoop node (class_name MusicLoop)
     demo.tscn / demo.gd          demo scene (buttons + keys 1, 2, S, P)
     LICENSE-CODE.txt             MIT (code)
@@ -23,7 +23,7 @@ kuro-vanta-godot-starter/
 
 **Try it:** Godot 4 > Import > select `project.godot` > Run (F5).
 
-**Use it in your game:** copy the `kuro_vanta_starter/` folder to the root of your project (`res://kuro_vanta_starter/`). Keep that path, or re-open `demo.tscn` and let Godot fix the paths.
+**Use it in your game:** copy the `addons/kuro_vanta_music/` folder to the root of your project (`res://addons/kuro_vanta_music/`). Keep that path, or re-open `demo.tscn` and let Godot fix the paths.
 
 ## Usage
 
@@ -61,8 +61,8 @@ $MusicLoop.track_started.connect(func(t): print("now playing ", t))
 
 ## Licence
 
-- **Code** (`music_loop.gd`, `demo.gd`, `demo.tscn`, `project.godot`): MIT, see `kuro_vanta_starter/LICENSE-CODE.txt`.
-- **Music** (`audio/03-midnight-touge.ogg`): **CC BY 4.0**, free for commercial and free games, videos and streams, also in open-source repos. Credit "Music: KURO VANTA" and indicate changes. No Content ID registration. See `kuro_vanta_starter/audio/LICENSE-AUDIO.txt`.
+- **Code** (`music_loop.gd`, `demo.gd`, `demo.tscn`, `project.godot`): MIT, see `addons/kuro_vanta_music/LICENSE-CODE.txt`.
+- **Music** (`audio/03-midnight-touge.ogg`): **CC BY 4.0**, free for commercial and free games, videos and streams, also in open-source repos. Credit "Music: KURO VANTA" and indicate changes. No Content ID registration. See `addons/kuro_vanta_music/audio/LICENSE-AUDIO.txt`.
 - **AI disclosure:** Music generated with AI (ACE-Step 1.5), disclosed.
 
 ## Known limits

@@ -1,6 +1,6 @@
 extends SceneTree
 func _init() -> void:
-	var ps: PackedScene = load("res://kuro_vanta_starter/demo.tscn")
+	var ps: PackedScene = load("res://addons/kuro_vanta_music/demo.tscn")
 	if ps == null:
 		print("FAIL load demo")
 		quit(1)
@@ -10,7 +10,7 @@ func _init() -> void:
 	await process_frame
 	var ml: MusicLoop = MusicLoop.new()
 	root.add_child(ml)
-	var s = load("res://kuro_vanta_starter/audio/03-midnight-touge.ogg")
+	var s = load("res://addons/kuro_vanta_music/audio/03-midnight-touge.ogg")
 	print("stream loaded: ", s != null, " len=", s.get_length() if s else -1, " loop=", s.loop if s else null)
 	ml.add_track("a", s)
 	ml.add_track("b", s)

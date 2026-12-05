@@ -1,4 +1,6 @@
-MIT License (applies to the code only: music_loop.gd, demo.gd, demo.tscn, project.godot)
+MIT License (applies to the code only: music_loop.gd, demo.gd, demo.tscn, project.godot).
+The bundled music (addons/kuro_vanta_music/audio/03-midnight-touge.ogg) is CC BY 4.0, see addons/kuro_vanta_music/audio/LICENSE-AUDIO.txt.
+Music generated with AI (ACE-Step 1.5), disclosed.
 
 Copyright (c) 2026 KURO VANTA
 

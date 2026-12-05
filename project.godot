@@ -6,7 +6,7 @@ config_version=5
 [application]
 
 config/name="KURO VANTA Drift Phonk Starter"
-run/main_scene="res://kuro_vanta_starter/demo.tscn"
+run/main_scene="res://addons/kuro_vanta_music/demo.tscn"
 config/features=PackedStringArray("4.2", "GL Compatibility")
 
 [rendering]
